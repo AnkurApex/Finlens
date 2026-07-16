@@ -1,0 +1,4 @@
+# Phase 5 — Spring Boot source placeholder
+# Package root: com.finlens
+# Layers to implement: controller → service → repository
+# See Architecture.md §4 for responsibilities.

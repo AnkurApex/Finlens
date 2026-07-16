@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Model cache (sentence-transformers downloads here)
+~/.cache/huggingface/
+ml-service/.cache/
+
+# Data (raw PDFs — too large for git)
+data/filings/
+data/raw/
+
+# DB data volume is managed by Docker, not git
+finlens_pgdata/
+
+# Java / Maven
+api-gateway/target/
+*.class
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local ingested filings under ml-service
+ml-service/data/filings/
+ml-service/data/raw/
+ml-service/scratch/

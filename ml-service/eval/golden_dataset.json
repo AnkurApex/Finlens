@@ -1,0 +1,42 @@
+[
+  {
+    "id": "aapl_risk_001",
+    "query": "What are Apple's main risk factors?",
+    "company": "Apple Inc.",
+    "filing_id": "AAPL_10K_2025",
+    "query_type": "factual",
+    "expected_terms": ["risk factors", "business", "financial condition", "stock price"]
+  },
+  {
+    "id": "aapl_litigation_001",
+    "query": "What litigation risks does Apple disclose?",
+    "company": "Apple Inc.",
+    "filing_id": "AAPL_10K_2025",
+    "query_type": "factual",
+    "expected_terms": ["legal", "proceedings", "litigation", "claims"]
+  },
+  {
+    "id": "aapl_revenue_numeric_001",
+    "query": "What was Apple's total revenue?",
+    "company": "Apple Inc.",
+    "filing_id": "AAPL_10K_2025",
+    "query_type": "numeric",
+    "expected_terms": ["revenue", "net sales"]
+  },
+  {
+    "id": "aapl_trend_001",
+    "query": "How did Apple's revenue trend over the last 3 years?",
+    "company": "Apple Inc.",
+    "filing_id": "AAPL_10K_2025",
+    "query_type": "trend",
+    "expected_terms": ["revenue", "net sales", "2025", "2024", "2023"]
+  },
+  {
+    "id": "aapl_comparison_001",
+    "query": "Compare Apple and Microsoft risk factors.",
+    "company": null,
+    "filing_id": "AAPL_10K_2025",
+    "query_type": "comparison",
+    "expected_terms": ["risk", "factors"]
+  }
+]

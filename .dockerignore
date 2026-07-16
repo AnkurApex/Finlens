@@ -1,0 +1,8 @@
+.git
+**/__pycache__
+**/*.pyc
+**/.venv
+**/target
+data/filings
+data/raw
+ml-service/.cache

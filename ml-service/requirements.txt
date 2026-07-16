@@ -1,0 +1,42 @@
+# ============================================================
+# FinLens ml-service — Python dependencies
+# Phase markers indicate when each dep becomes active.
+# ============================================================
+
+# ── Phase 1: Ingestion Foundation ───────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic>=2.7,<3
+pydantic-settings>=2.2,<3
+
+# PDF parsing — PyMuPDF only for Phase 1.
+# Add unstructured[pdf] in Phase 3 only if scanned/complex PDFs require it.
+pymupdf==1.28.0                 # cp310-abi3 wheel — works on Python 3.10-3.13
+
+# Embeddings — bge-large-en-v1.5 (1024-d) or e5-large-v2 (1024-d)
+sentence-transformers==3.3.1    # py3-none-any — Python 3.13 compatible
+
+# Database
+psycopg2-binary>=2.9.9          # pre-built binary wheel; no build tools needed
+pgvector>=0.3.2           # Python pgvector adapter for psycopg2
+python-dotenv==1.0.1
+requests>=2.31,<3         # SEC EDGAR downloader
+
+# ── Phase 2: LLM Provider (single-agent RAG prototype) ──────
+openai>=1.30,<2           # LLM synthesis; optional — ExtractiveProvider used if no API key
+httpx>=0.27,<1            # openai SDK transport dep; pinned for reproducibility
+
+# ── Phase 3: Hybrid Retrieval + Agent Orchestration ─────────
+rank_bm25==0.2.2              # Phase 3B: BM25 sparse retrieval
+langgraph>=0.2,<0.4              # Phase 3A: Router Agent + conditional edges
+langchain-core>=0.2,<0.4         # Phase 3A: LangGraph dependency
+pandas<3                       # Phase 3B: Tapas Table QA dependency
+protobuf                       # Phase 3B: HuggingFace tokenizer dependency
+
+
+# ── Phase 4: Eval ───────────────────────────────────────────
+# ragas>=0.1,<0.2
+# datasets>=2.19
+
+# ── Phase 5: Observability ──────────────────────────────────
+# langfuse>=2.0,<3

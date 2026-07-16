@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+finlens:
+  ml-service:
+    base-url: ${ML_SERVICE_BASE_URL:http://127.0.0.1:8000}
+  eval-report-path: ${FINLENS_EVAL_REPORT_PATH:../ml-service/eval/eval_report.md}
+
+spring:
+  application:
+    name: finlens-api-gateway
